@@ -2,10 +2,10 @@
   "version": "0.1.0",
   "config": {
     "images": {
-      "trustant": "ghcr.io/trustant/trustant:trustant_v1.0.3_26.324.1910"
+      "trustant": "ghcr.io/trustant/trustant:trustant_v1.1.0_26.359.1242"
     },
     "version": {
-      "trustant": "v1.0.3"
+      "trustant": "v1.1.0"
     }
   }
 }
